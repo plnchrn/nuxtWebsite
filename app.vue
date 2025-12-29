@@ -1,9 +1,6 @@
-<script lang="ts" setup>
-const a = 1;
-</script>
+<script lang="ts" setup></script>
 
 <template>
-  <!--  <Test />-->
   <NuxtLayout> </NuxtLayout>
 </template>
 

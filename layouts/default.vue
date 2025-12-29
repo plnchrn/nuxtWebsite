@@ -2,9 +2,8 @@
 
 <template>
   <div>
-    хедер
+    <Header :is-fon="false" />
     <NuxtPage />
-    футер
   </div>
 </template>
 

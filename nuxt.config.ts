@@ -6,6 +6,7 @@ export default defineNuxtConfig({
   eslint: {
     // опции, например checker: true для проверки в dev
   },
+  css: ["@/assets/styles/main.scss"],
   vite: {
     css: {
       preprocessorOptions: {
